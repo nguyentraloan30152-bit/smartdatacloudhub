@@ -1,2 +1,4 @@
 #google
 google.com, pub-2676982034432011, DIRECT, f08c47fec0942fa0
+#meta
+facebook.com, 1459455925517224, RESELLER, c3e20eee3f780d68
